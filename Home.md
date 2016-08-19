@@ -25,7 +25,7 @@ The learning objectives of the first day (Sunday, July 10th) consist of explorin
     Session, course, and materials design
     Assessment and feedback in training
 
-The following days (from Monday to friday) TtT participants will be able to act as training assistants, and will attend end-of-the-day recapitulation meetings where the effectiveness of the methods is assessed and discussed. They will be asked to prepare short reports as assignments.
+The following days (from Monday to Friday) TtT participants will be able to act as training assistants, and will attend end-of-the-day recapitulation meetings where the effectiveness of the methods is assessed and discussed. They will be asked to prepare short reports as assignments.
 
     Learning outcomes
 
@@ -57,6 +57,8 @@ Time 	Activity
 14.15 - 16.30 	Session 3: Session, course, and materials design
 16.00 - 17.30 	Session 4: Assessment and feedback in training
 17.30 - 18.00 	Wrap-up and assignments
+
+
 Session 1: Review of learning principles and how they apply to training
 
     Terminology used in learning;
@@ -70,9 +72,9 @@ Session 1: Review of learning principles and how they apply to training
 Session 2: Training techniques that can be used to enhance learner engagement and participation
 
     Delivering a learning event as a mission; establishing learning mode, teamwork and mutual trust;
-    Teaching as a preformance art: promoting learner engagement;
+    Teaching as a performance art: promoting learner engagement;
     The GOBLET skills matrix for trainers;
-    Motivation and demotivation;
+    Motivation and de-motivation;
     Closed loop learning delivery;
     Learning by doing;
     Retention;
@@ -114,7 +116,7 @@ Ideas for Challenges:
 
     Day 1 Challenge:
 
-        Read the Sofware Carpentry Instructor training document on Concept maps
+        Read the Software Carpentry Instructor training document on Concept maps
         If you want you can find further material on Wikipedia
         Choose a topic that can be explained/taught in 3 minutes
         Write Learning Objectives and Outcomes
